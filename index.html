@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Tic Tac Toe — Responsive</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app" role="application" aria-label="Tic Tac Toe game">
+    <header>
+      <div>
+        <h1>✨ Tic Tac Toe</h1>
+        <div class="sub">Mobile-friendly • Keyboard & screen-reader accessible</div>
+      </div>
+      <div class="controls" aria-label="Game settings">
+        <select id="mode" class="select" aria-label="Game mode">
+          <option value="pvp">2 Players (Same Device)</option>
+          <option value="cpu">Vs Computer</option>
+        </select>
+        <select id="starter" class="select" aria-label="First player">
+          <option value="X">X starts</option>
+          <option value="O">O starts</option>
+        </select>
+      </div>
+    </header>
+
+    <section class="board-wrap">
+      <div id="board" class="board" role="grid" aria-label="Game board" aria-live="polite"></div>
+      <div class="info-bar">
+        <div id="status" class="status" aria-live="polite"></div>
+        <div class="scores" aria-label="Score">
+          <div class="pill"><span class="x">X</span> <span id="scoreX">0</span></div>
+          <div class="pill"><span class="o">O</span> <span id="scoreO">0</span></div>
+          <div class="pill">Draw <span id="scoreD">0</span></div>
+        </div>
+      </div>
+      <footer>
+        <button id="newRound" class="btn">New Round</button>
+        <button id="reset" class="btn ghost" title="Reset game & scores">Reset All</button>
+      </footer>
+    </section>
+
+    <aside class="info-panel">
+      <div class="status">
+        <strong>How to play</strong>
+        <span class="sub">Tap any empty square. 3 in a row wins. Change mode to play the computer.</span>
+      </div>
+    </aside>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
